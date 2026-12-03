@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: 23092b3149b4b3ae54bcdc5d4082758e_005c524fee6811f1a20652540072b1e8
-    ReservedCode1: wXQKK3wEed7I0OqhRUD/EmD9GM/vZ0viM663K1fYfXvssyaXa8hrcpmcDXddpzykZa/w+7QjSYDOb+UHadIZBHZHpOOg+z0cKiNGJNO7w/nZr+x7SZQwHDpJ7uX7HdsiF3hZgiTUzDVj9eVzCCWp4Ik3NA+P29tMP0cRbnV0yhfjWQ890FEDV0Oo7cg=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: 23092b3149b4b3ae54bcdc5d4082758e_005c524fee6811f1a20652540072b1e8
-    ReservedCode2: wXQKK3wEed7I0OqhRUD/EmD9GM/vZ0viM663K1fYfXvssyaXa8hrcpmcDXddpzykZa/w+7QjSYDOb+UHadIZBHZHpOOg+z0cKiNGJNO7w/nZr+x7SZQwHDpJ7uX7HdsiF3hZgiTUzDVj9eVzCCWp4Ik3NA+P29tMP0cRbnV0yhfjWQ890FEDV0Oo7cg=
----
-
 # 电子信息类在校生，在做能装到别人机器上的东西
 
 现在手上两件事：让「简记」真正上线，让「批量解压控制台」变成一个陌生人敢依赖的工具。
@@ -21,7 +10,7 @@ AIGC:
 
 ## 简记 · 家庭记账，四端同步
 
-家庭场景记账工具。微信小程序为主端，桌面与移动端共用一套数据模型。
+家庭场景记账工具。微信小程序为主端，桌面与移动端允用一套数据模型。
 
 | 平台 | 版本 | 状态 |
 |---|---|---|
@@ -57,4 +46,3 @@ python batch_extract.py --input-dir "D:\packs" --output "D:\out"
 - 2026-12 · 仓库治理：license、topics、归档测试仓
 - 2026-12 · 简记小程序提审
 - 2027-01 · 拆 batch-extractor 的 76KB 单文件，补测试与 CI
-*（内容由AI生成，仅供参考）*
